@@ -16,7 +16,7 @@ int main(void) {
  
     if (scanf("%lf %lf", &x, &y) != 2) {
         return 1;
-    }
+    }     
  
     to_polar(x, y, &r, &theta);
     printf("%.3f,%.2f", r, theta);
